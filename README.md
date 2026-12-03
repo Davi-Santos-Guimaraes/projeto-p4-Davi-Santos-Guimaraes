@@ -2,7 +2,7 @@
 
 **Aluno:** Davi Santos Guimarães  
 **Disciplina:** Paradigmas de Linguagens de Programação  
-**Tag Atual:** `[P4-ETAPA-05]`
+**Tag Atual:** `[P4-ETAPA-07]`
 
 ---
 
@@ -73,8 +73,8 @@ O problema possui uma lógica de negócio clara que permite ser decomposta de fo
 Possíveis linguagens para cada paradigma e justificativas:
 *   **Imperativo (C):** Linguagem com que estou mais confortável em trabalhar com loops.
 *   **Orientado a Objetos (C#):** Aprendi a usar C# em POO e acredito que pode ser uma boa linguagem para resolver esse problema.
-*   **Funcional (Python):** Python provavelmente vai ser a que irei usar para esse.
-*   **Lógico (Prolog):** Não sei o porquê ainda, mas é a mais recomendada para esse tipo de paradigma.
+*   **Funcional (Python 3.10+):** Implementado com funções puras, composição, funções de alta ordem e dados imutáveis, separando o cálculo da saída no terminal.
+*   **Lógico (Prolog):** Implementado com fatos, regras e consultas relacionais, usando unificação, backtracking, recursão e negação por falha para inferir matrículas válidas.
 
 ---
 
@@ -83,26 +83,5 @@ Possíveis linguagens para cada paradigma e justificativas:
 * [P4-ETAPA-03] [Imperativo](./imperativo/main.c)
 * [P4-ETAPA-04] [Programa Orientado a Objeto](./poo/ProgramaPoo.cs)
 * [P4-ETAPA-05] [COMPARAÇÃO ENTRE IMPERATIVO E POO](./docs/Comparacao_entre_Imperativo_e_Poo.md)
-
-## Estrutura do Repositório
-
-```text
-projeto-p4-Davi-Santos-Guimaraes/
-│
-├── README.md
-│
-├── docs/
-│   ├── casos.md
-│   ├── problema.md
-│   ├── especificacao.md
-│   ├── decisoes.md
-│   └── comparacao-final.md
-│
-├── testes/
-│   └── casos.md
-│
-├── imperativo/
-├── poo/
-├── funcional/
-├── logico/
-└── integrado/
+* [P4-ETAPA-06] [Código funcional](./funcional/funcional.py)
+* [P4-ETAPA-07] [Paradigma Lógico](./logico/main.pl)

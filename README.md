@@ -2,7 +2,7 @@
 
 **Aluno:** Davi Santos Guimarães  
 **Disciplina:** Paradigmas de Linguagens de Programação  
-**Tag Atual:** `[P4-ETAPA-07]`
+**Tag Atual:** `[P4-ETAPA-08]`
 
 ---
 
@@ -85,3 +85,4 @@ Possíveis linguagens para cada paradigma e justificativas:
 * [P4-ETAPA-05] [COMPARAÇÃO ENTRE IMPERATIVO E POO](./docs/Comparacao_entre_Imperativo_e_Poo.md)
 * [P4-ETAPA-06] [Código funcional](./funcional/funcional.py)
 * [P4-ETAPA-07] [Paradigma Lógico](./logico/main.pl)
+* [P4-ETAPA-08] [Comparação entre funcional e lógico](./comparacao-funcional-lógico/comparacao.md)
